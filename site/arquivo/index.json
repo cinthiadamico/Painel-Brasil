@@ -5,8 +5,16 @@
       "month": "2026-11",
       "days": [
         {
+          "date": "2026-11-30",
+          "count": 35,
+          "claude_count": 0,
+          "claude_original": false,
+          "path": "arquivo/2026-11/2026-11-30/materias.json",
+          "claude_path": null
+        },
+        {
           "date": "2026-11-29",
-          "count": 144,
+          "count": 160,
           "claude_count": 0,
           "claude_original": false,
           "path": "arquivo/2026-11/2026-11-29/materias.json",
@@ -14,7 +22,7 @@
         },
         {
           "date": "2026-11-28",
-          "count": 162,
+          "count": 163,
           "claude_count": 0,
           "claude_original": false,
           "path": "arquivo/2026-11/2026-11-28/materias.json",
