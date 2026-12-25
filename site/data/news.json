@@ -1,10 +1,304 @@
 {
   "schema_version": 1,
   "status": "parcial",
-  "last_checked_at": "2026-12-25T03:06:46.075576+00:00",
-  "last_success_at": "2026-12-25T03:06:46.075576+00:00",
+  "last_checked_at": "2026-12-25T10:31:40.331516+00:00",
+  "last_success_at": "2026-12-25T10:31:40.331516+00:00",
   "coverage_window_hours": 168,
   "items": [
+    {
+      "id": "6c5e4fbca3731993",
+      "title": "Transporte coletivo de Palmas terá escala de domingo nesta sexta-feira (25) e em 1º de janeiro",
+      "summary": "O veículo G1 publicou uma atualização sobre: transporte coletivo de Palmas terá escala de domingo nesta sexta-feira (25) e em 1º de janeiro. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/25/transporte-coletivo-de-palmas-tera-escala-de-domingo-nesta-sexta-feira-25-e-em-1o-de-janeiro.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T10:02:16+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "72dbbbfa063acdc2",
+      "title": "Polícia Federal prende mulher com cápsulas de cocaína nas partes íntimas e ingeridas",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: polícia Federal prende mulher com cápsulas de cocaína nas partes íntimas e ingeridas. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-federal-prende-mulher-com-capsulas-de-cocaina-nas-partes-intimas-e-ingeridas.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T09:44:00+00:00",
+      "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "b936692404c46529",
+      "title": "Voadora em shopping: polícia pede imagens e busca casal filmado brigando com criança",
+      "summary": "O veículo G1 publicou uma atualização sobre: voadora em shopping: polícia pede imagens e busca casal filmado brigando com criança. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/voadora-em-shopping-policia-pede-imagens-e-busca-casal-filmado-brigando-com-crianca.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T09:10:52+00:00",
+      "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "38f3825e27d493c2",
+      "title": "Gêmeos de Uberaba escolhem a mesma profissão e querem trabalhar juntos: 'é como se fôssemos um só'",
+      "summary": "O veículo G1 publicou uma atualização sobre: gêmeos de Uberaba escolhem a mesma profissão e querem trabalhar juntos: 'é como se fôssemos um só'. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/25/gemeos-de-uberaba-escolhem-a-mesma-profissao-e-querem-trabalhar-juntos-e-como-se-fossemos-um-so.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T09:00:03+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "abb12ca8e914f0ee",
+      "title": "Câmara de Jataí abre concurso com salários de até R$ 9,3 mil",
+      "summary": "O veículo G1 publicou uma atualização sobre: câmara de Jataí abre concurso com salários de até R$ 9,3 mil. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/go/goias/noticia/2026/12/25/camara-de-jatai-abre-concurso-com-salarios-de-ate-r-93-mil.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "ebc6e486a1aa6488",
+      "title": "Superintendente do HU-Unifap recebe medalha do Governo Federal por pesquisas com copaíba e urucum",
+      "summary": "O veículo G1 publicou uma atualização sobre: superintendente do HU-Unifap recebe medalha do Governo Federal por pesquisas com copaíba e urucum. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/25/superintendente-do-hu-unifap-recebe-medalha-do-governo-federal-por-pesquisas-com-copaiba-e-urucum.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "category": "Governo federal",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "1f99521112233dae",
+      "title": "Novo presidente da Câmara Municipal quer ampliar atuação no planejamento de SP",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: novo presidente da Câmara Municipal quer ampliar atuação no planejamento de SP. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/novo-presidente-da-camara-municipal-quer-ampliar-atuacao-no-planejamento-de-sp.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T09:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "00fd7f51bb0e5baf",
+      "title": "Eneva avança em internacionalização com acordo de exploração na Venezuela - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: eneva avança em internacionalização com acordo de exploração na Venezuela. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS0MxLWFKVmlBTHlPUXJ5VjBzd09GYWZLSHkzRHZ0aEs3N25GV19xV09QTXZwd3lua3BUamcxUXdpWHl2OUR6RjlHY3BHTTFEWGR3VHZ5RGhlQjFQV3RBamd2Wl9XTVo2VmY4ekpVdTR2M0pkd1k2NnV1dUkwcEJ6QS1oN1NMRFhnZ3MzdEFmdGx6TXhaaVJ0UGdGbGp6UGVDQVpsTVhHVGRqd3I4eFZkNExWcHRXRk5rdkJFYg?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-25T08:35:18+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "ed42f0f95b9c4941",
+      "title": "Personagem de 'Por você' surgirá vestido de Papai Noel durante surpresa em hospital - O GLOBO",
+      "summary": "O veículo O GLOBO publicou uma atualização sobre: personagem de 'Por você' surgirá vestido de Papai Noel durante surpresa em hospital. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNzVoVklyTkUwcFE2V1RndVZBdFdtV3NNdkVvUEZqVjBRck5VcHZJMmpRT3ZoQ2s0WEdkcVFaVWRqU1FEQ3hhblNtdnZxR1lMR2pMY01ybzNmeEh5Uy1QVjJON0M3eGhUU3JkMzFsSWlFbEs3X1BsM0tBamg3WkE1RHVza0dEczBUUGU1NkUxNzhKcldyUjFOM0hHbzBfMmstaDhPOHV0eTd6OG5zellfWHFaZWJGUldoLTlUTUJGejBGZmVzZTVfWnNOaWRieDJQSkpKVTl1anJzS0Rw0gHrAUFVX3lxTE1iYW85S0ticndSd0JvczdncGtrWXJqd0tSTk1iTXZxOHlFTzJNSXBRVk9waDA4LXNod1RRLWdwVzRrRU5DdXRkMFFpTHk2dlBzT2JYemUtbzNTVk1Vd0lOLVBtbVd0ejEzbEhqNjlISXktbmgwQkZpbUJ0T3ZnWE12RWVNbGxFSjZuZE8wVEFlLVFxMy1oUkktNzlLdTdTMG1wUjdPYW8yTkZVcE1yT3ozc21xU3F6TVRTU2J1bWpNVGNrTkpIQ09XQzgyZ3FzOXpsbkJCZTFSWGkyRkhkNTFIdFlnbERXbGFXYkk?oc=5",
+      "source": "O GLOBO",
+      "published_at": "2026-12-25T08:00:00+00:00",
+      "category": "Saúde",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "9f88a0038267a3d6",
+      "title": "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
+      "summary": "O veículo G1 publicou uma atualização sobre: china diz que EUA devem 'cessar ameaças de uso da força' contra Cuba. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T07:42:28+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "3af7cba44f3c97d0",
+      "title": "Após recorde de ministras em 2023, Lula 4 terá menos mulheres na Esplanada - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: após recorde de ministras em 2023, Lula 4 terá menos mulheres na Esplanada - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONm5iTHV3ZUlqc0ZNYVZjYmdFUVJ5SlVjU1IxY0FlbWVSdjVnSnY0Nm5zMDd5OFJlRXFqUmRZcmdCTkI0TFFOY3VpSERsSGlaUTJRUUFGdXUxRFJlVUxHRFFIa0VSNzU3RnJINzQxbVlXYTlXZHVsM2VBNWVEVjlMdUZhbkVWQlV4QzlhTTl6NjBBNW56NmlLdzRMUUhKLV96VWNpeHFkWVRLZzA?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "8650d606be7b12a7",
+      "title": "Com direito a coruja e Chapéu Seletor, moradora do interior de SP surpreende filha com árvore de Natal inspirada em Harry Potter",
+      "summary": "O veículo G1 publicou uma atualização sobre: com direito a coruja e Chapéu Seletor, moradora do interior de SP surpreende filha com árvore de Natal inspirada em Harry Potter. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/com-direito-a-coruja-e-chapeu-seletor-moradora-do-interior-de-sp-surpreende-filha-com-arvore-de-natal-inspirada-em-harry-potter.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "cee25e42a87e6b34",
+      "title": "Inteligência epidemiológica: como a tecnologia pode ajudar o Brasil a prever surtos de doenças",
+      "summary": "O veículo G1 publicou uma atualização sobre: inteligência epidemiológica: como a tecnologia pode ajudar o Brasil a prever surtos de doenças. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/saude/noticia/2026/12/25/inteligencia-epidemiologica-como-a-tecnologia-pode-ajudar-o-brasil-a-prever-surtos-de-doencas.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "64ceaea6e6a9aa04",
+      "title": "Após batalha por tratamento para doença rara, jovem cearense sonha em estudar no ITA",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: após batalha por tratamento para doença rara, jovem cearense sonha em estudar no ITA. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/apos-batalha-por-tratamento-para-doenca-rara-jovem-cearense-sonha-em-estudar-no-ita.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "category": "Saúde",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "89dec1ab8fe66b53",
+      "title": "Conquista de maior impacto de Trump pode estar em nova ordem judicial nos EUA",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: conquista de maior impacto de Trump pode estar em nova ordem judicial nos EUA. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/conquista-de-maior-impacto-de-trump-pode-estar-em-nova-ordem-judicial-nos-eua.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "6f69f0a8eec83bea",
+      "title": "Entre curtidas e votos: como as redes sociais transformaram as eleições - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: entre curtidas e votos: como as redes sociais transformaram as eleições - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBibV8xcnlvNEtpXzkxOUFkUkE2N2tEaXJJVFpFS3ItX1FoekxnSlN4Nnp5bGtQWmJGdFJ3cjBVM21CTXVkX2dVb1dyWVg0ZHh2UUVraEZuZ1hrUnFmMXI1RkhzMGwxVVlqNzNaXw?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-25T06:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "81548db8c22ba9df",
+      "title": "Previsão do tempo hoje para Professor Jamil (GO): Sol com algumas nuvens; não chove",
+      "summary": "O veículo G1 publicou uma atualização sobre: previsão do tempo hoje para Professor Jamil (GO): Sol com algumas nuvens; não chove. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-professor-jamil-go-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T05:33:52+00:00",
+      "category": "Educação",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "38d0ed30010f782d",
+      "title": "Previsão do tempo hoje para Senador Canedo (GO): Sol com algumas nuvens; não chove",
+      "summary": "O veículo G1 publicou uma atualização sobre: previsão do tempo hoje para Senador Canedo (GO): Sol com algumas nuvens; não chove. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-senador-canedo-go-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T05:33:51+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "84c8001a32e38f2a",
+      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "summary": "O veículo The New York Times publicou uma atualização sobre: blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "source": "The New York Times",
+      "published_at": "2026-12-25T05:01:28+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "5d0a7b05aa98c8d3",
+      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+      "summary": "O veículo The New York Times publicou uma atualização sobre: china Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+      "source": "The New York Times",
+      "published_at": "2026-12-25T05:01:20+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "ed67cfb4f135510f",
+      "title": "Cercado por crises, Paraguai vê fim do \"boom econômico\" dos últimos anos - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: cercado por crises, Paraguai vê fim do \"boom econômico\" dos últimos anos - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0dzT0Z2bjU4bGpoZmxSTXJUcUNYRkFKMzVRLVBtTkFZaGc2N3Vwa1NmUHJsZ2xaaExycFgyOC1vb2JoenVQTmozTVEzcTVWclk2bkpLcUNvS3FCbU1UczViOVppSXhXQXBTOXZHaW1oQ2xFRzlpdzhUN1BsLUVGYjlvQzZoU0V3dFJURnBGZ0kwSjNCR21UNU5BcDJQUFNKOU5hVw?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
     {
       "id": "6fba5bea87d0ae90",
       "title": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
@@ -62,20 +356,6 @@
       "archive": false
     },
     {
-      "id": "a7a088162bb51dde",
-      "title": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T02:00:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "c6913509f8a49a30",
       "title": "China confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem",
       "summary": "O veículo G1 publicou uma atualização sobre: china confirma três casos de coronavírus MERS, com uma morte, e OMS investiga origem. Consulte a reportagem para contexto, dados e declarações.",
@@ -104,20 +384,6 @@
       "archive": false
     },
     {
-      "id": "847d40a328dee2d4",
-      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "summary": "O veículo Agência Brasil publicou uma atualização sobre: em pronunciamento, Lula celebra fim da escala 6x1 e das bets. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-      "source": "Agência Brasil",
-      "published_at": "2026-12-25T00:25:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "8b9ac7059e5ab8b7",
       "title": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
       "summary": "O veículo G1 publicou uma atualização sobre: rússia e Ucrânia iniciam trégua de Natal após onda de ataques. Consulte a reportagem para contexto, dados e declarações.",
@@ -125,48 +391,6 @@
       "source": "G1",
       "published_at": "2026-12-25T00:23:59+00:00",
       "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "0d659308ee9dc024",
-      "title": "Justiça decreta prisão de suspeito após deslizamento matar três pessoas em SP",
-      "summary": "O veículo G1 publicou uma atualização sobre: justiça decreta prisão de suspeito após deslizamento matar três pessoas em SP. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/justica-decreta-prisao-de-suspeito-apos-deslizamento-matar-tres-pessoas-em-sp.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T00:19:09+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "3598bcc44e2b7847",
-      "title": "Sem luz na véspera de Natal: moradores da Região Metropolitana do Rio relatam falta de energia elétrica e prejuízos na ceia - O GLOBO",
-      "summary": "O veículo O GLOBO publicou uma atualização sobre: sem luz na véspera de Natal: moradores da Região Metropolitana do Rio relatam falta de energia elétrica e prejuízos na ceia. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcXJobWRrd2NnX0lVTGNhWU9wMnh0bU8tSnFORzZDV19TaTA1dzdxX3BXTXB0QXBrUlFhUkFTVjNLN2tUd20zNEFzOFZxNkg2M0JlNmM0UmtXYmtQNXJjYWc1M2pYT1U2eWliRnJZQ0pTZUIyN3NZUEIxMjZJRDJyQWlBdkJzVUthVmZuRlpsa0lPRmJfY3hNT3dydG1HSXpGamZBVnZaNUJ3Z0RwSmJHUzJsZi1yMGFKaDAtd0pySWlOWTZYT1VlQVNaRFhEdlhCLW5aZ21yQzAyanIycWVRUzBaMHNSWFRYSDA2U1YyS1BvZUdsX3otWXBNaklFZlM3V1F6b3d1ek7SAZcCQVVfeXFMTnpjY09wLXZBVGFXRlRxRWxmSnVqSTJ4TWQ2dlpya2JkOGJTNkkxRVBSSWZxLXVJTTVyb0JfbEszcUZjTmxrdWZoZldhRnI0T2FRUXo5OGNlWmRuVjdFT0d1TUVFMzA1QjlKa3ZIaDdnTlFHTG1IWXhJa3MtdkFsRWlyemFEbEhwTzJOZ0FrSGlGUWNsUU5wa2V0aW9IRFpwbVpDMURNUlpQVGVZTzJWSDdpbl9obml6N3lQM1JfSG9aS0diQW9iR2dPcUNmV1ZfRFVwOV9BZTJEcU5BRDFEVXcweWVGYmR2TEFBU3ctZU8wOUt6WUlLT0szaGFIdEhRWmpkUU50WmlTQllFS1FRTHRRdFoxYVZN?oc=5",
-      "source": "O GLOBO",
-      "published_at": "2026-12-25T00:14:21+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "43cdd0fde947e631",
-      "title": "'Lula 4 divide os ministérios entre derrotados e vendedores de votos', afirma leitor",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: 'Lula 4 divide os ministérios entre derrotados e vendedores de votos', afirma leitor. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/lula-4-divide-os-ministerios-entre-derrotados-e-vendedores-de-votos-afirma-leitor.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T00:00:00+00:00",
-      "category": "Política",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -188,9 +412,9 @@
       "archive": false
     },
     {
-      "id": "d5d316d4fe118182",
-      "title": "Na TV, Lula faz balanço do ano e destaca fim da 6x1 e proibição das bets - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: na TV, Lula faz balanço do ano e destaca fim da 6x1 e proibição das bets - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "id": "33f46267262c7d01",
+      "title": "Na TV, Lula admite custo de vida alto e comemora fim da 6x1 e das bets - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: na TV, Lula admite custo de vida alto e comemora fim da 6x1 e das bets - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxSkRhU3dCT3FqdW1PVDFDSWR1RDJZSmU4NGJkMUNBeW9oTnVrV1dsbzAxQlQ4QnVEOTJVRUJuQ3lEbXVWWVFRcFJUN0VrRjhkREdxcGlkSTBiSnpDQS0zb1VoMkdRMXFvanFj?oc=5",
       "source": "Metrópoles",
       "published_at": "2026-12-24T23:38:00+00:00",
@@ -244,48 +468,6 @@
       "archive": false
     },
     {
-      "id": "7e4f1873e0c64751",
-      "title": "Lula admite que 'custo de vida ainda está alto', defende enfentamento de facções e diz que Brasil não pode vender terras raras ‘a preço de banana’ - O GLOBO",
-      "summary": "O veículo O GLOBO publicou uma atualização sobre: lula admite que 'custo de vida ainda está alto', defende enfentamento de facções e diz que Brasil não pode vender terras raras ‘a preço de banana’. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQV3VCaVU2SWhpdGM3LU55eHZveWhnV0dySUYwNzkwUXktVUxZWkRVeThBTG9ZdTRNMkhIbVVTLVUyQjZKeGJZTjA4eFdpdWJVT0ZSSmYtZTU0Z1pUNGQ2MzNvTEwwSm91d3ROTms2YjdrWHJnaUhqZnJEZDlrQ0lqVi02ckhfeHpidWQ0aFVSbzFoTTJyYUhtdjV0ZWJ6TGhGWWFGT0ZmUzM2S2lPVkNrNU5FX0QyZy04bEJTeHhIRWk1VUx2SHNlbDcxYjdBRDF2NTc0ZS1Yb1BXaEV1YnFrQl8yS1lrS3FFd3ZHQmxDNjU0VHMzRm9ORm1nY09weUZUc0FObWRnLWpteFdaeUHSAZwCQVVfeXFMTVRUblNJNERyNmdreGVFSEk5am1NTXhRel9TbGx6Q2QzTFNVbEo5enh3YW5RNWJ0WktqM1l0WjItd2RuYnNwTzBfWWV5bkRBSWxPMWtOSkd6WkpOMXp4YmhtVEY4Yzk2MVdKek10WkNZLW5jQ2l3SDlaRlRsdjhVVDhoVFN6RlF1bjJqOUZoZG5ZaGtRTVRMRERIcGpkWm94UWJVd00xSUQ3VUxrVWNpeVU2SmhRNjJBU3VCUmVlTjF1RGo5UnNBRGZINXA2R1VFTW5XS1BsV2c3OGdVaDdrU3FsSFJGOC1KQUhHMFdMTDh5SUhMNmhpcGUzVjZlc0RHMTVPMEtYX1lJQURtc1JLczJETzljYXlYNVA2d0Y?oc=5",
-      "source": "O GLOBO",
-      "published_at": "2026-12-24T23:30:54+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "320334f12f5194ee",
-      "title": "Corinthians recebe R$ 40 milhões da XP, paga salários, 13º e parte de acordo com a União",
-      "summary": "O veículo VEJA publicou uma atualização sobre: corinthians recebe R$ 40 milhões da XP, paga salários, 13º e parte de acordo com a União. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://veja.abril.com.br/esporte/corinthians-recebe-r-40-milhoes-da-xp-paga-salarios-13o-e-parte-de-acordo-com-a-uniao/",
-      "source": "VEJA",
-      "published_at": "2026-12-24T23:30:24+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "fe4d6a9145e4cdee",
-      "title": "Governadora Celina Leão sanciona lei que cria empresa pública para assumir dívidas do BRB",
-      "summary": "O veículo G1 publicou uma atualização sobre: governadora Celina Leão sanciona lei que cria empresa pública para assumir dívidas do BRB. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/governadora-celina-leao-sanciona-lei-que-cria-empresa-publica-para-assumir-dividas-do-brb.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T23:23:47+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "81d8fb672656d9eb",
       "title": "Na Missa do Galo, papa Leão XIV diz que \"caminho da vida está na caridade\". - Metrópoles",
       "summary": "O veículo Metrópoles publicou uma atualização sobre: na Missa do Galo, papa Leão XIV diz que \"caminho da vida está na caridade\". - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
@@ -321,20 +503,6 @@
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-24T22:45:00+00:00",
       "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "a05bbf4e4e6bf656",
-      "title": "EUA e China prorrogam trégua comercial por seis meses em meio a novas tensões",
-      "summary": "O veículo VEJA publicou uma atualização sobre: eUA e China prorrogam trégua comercial por seis meses em meio a novas tensões. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://veja.abril.com.br/mundo/eua-e-china-prorrogam-tregua-comercial-por-seis-meses-em-meio-a-novas-tensoes/",
-      "source": "VEJA",
-      "published_at": "2026-12-24T22:42:24+00:00",
-      "category": "Internacional",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -468,20 +636,6 @@
       "archive": false
     },
     {
-      "id": "c1648fdc74e8acc2",
-      "title": "Seleção com 244 vagas na Educação de Santana do Paraíso encerra inscrições na segunda (28)",
-      "summary": "O veículo G1 publicou uma atualização sobre: seleção com 244 vagas na Educação de Santana do Paraíso encerra inscrições na segunda (28). Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/24/selecao-com-244-vagas-na-educacao-de-santana-do-paraiso-encerra-inscricoes-na-segunda-28.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T20:33:25+00:00",
-      "category": "Educação",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "96c68903d9e60d13",
       "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
       "summary": "O veículo Agência Brasil publicou uma atualização sobre: mais 57 condenados pelos atos golpistas têm pena reduzida. Consulte a reportagem para contexto, dados e declarações.",
@@ -489,62 +643,6 @@
       "source": "Agência Brasil",
       "published_at": "2026-12-24T20:32:00+00:00",
       "category": "STF e Justiça",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "27c5a2bcb7092cfa",
-      "title": "Homem morre após ser agredido perto de hospital em Pilar do Sul",
-      "summary": "O veículo G1 publicou uma atualização sobre: homem morre após ser agredido perto de hospital em Pilar do Sul. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/homem-morre-apos-ser-agredido-perto-de-hospital-em-pilar-do-sul.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T20:29:25+00:00",
-      "category": "Saúde",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "cabf1113bafb0525",
-      "title": "Gruta onde Jesus teria nascido passa por reforma após 600 anos - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: gruta onde Jesus teria nascido passa por reforma após 600 anos - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYldVTUtMUUZxSS1LRl9SR2c2WVJtX2NiZ1hDRDJIVmlzYkR6el9oWXdwXzI4Tm13WnVQRmF4dU8yYmRYNjgwSHhnUzhscjZsRExmaW0tM2dhS1E2bGRPNlF5Z0dQdHQ0TWlobi1uX1M0YkxpamNNQ0xmZVR1V2NNRndlYTdZMUpha1Q3aS1BUEVhaHNXNkRYSWpZYw?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-24T20:26:00+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "dd61e5e4f9c2f96d",
-      "title": "IFG pede indenização de R$ 380 mil a servidora que não conseguiu concluir doutorado no prazo por problemas de saúde, mas Justiça nega",
-      "summary": "O veículo G1 publicou uma atualização sobre: iFG pede indenização de R$ 380 mil a servidora que não conseguiu concluir doutorado no prazo por problemas de saúde, mas Justiça nega. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/go/goias/noticia/2026/12/24/ifg-cobra-r-383-mil-de-servidora-que-atrasou-doutorado-por-problemas-de-saude-mas-justica-anula-cobranca.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T20:18:49+00:00",
-      "category": "Saúde",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "35f58987095fb327",
-      "title": "Idosa sai de cirurgia com caveira desenhada na perna em hospital de Vila Velha",
-      "summary": "O veículo G1 publicou uma atualização sobre: idosa sai de cirurgia com caveira desenhada na perna em hospital de Vila Velha. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/24/idosa-sai-de-cirurgia-com-caveira-desenhada-na-perna-em-hospital-de-vila-velha.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T20:17:06+00:00",
-      "category": "Saúde",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -562,90 +660,6 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "ae9058f4952e1888",
-      "title": "Viatura da Polícia Militar Rodoviária se envolve em acidente durante perseguição em Palmital",
-      "summary": "O veículo G1 publicou uma atualização sobre: viatura da Polícia Militar Rodoviária se envolve em acidente durante perseguição em Palmital. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/24/viatura-da-policia-militar-rodoviaria-se-envolve-em-acidente-durante-perseguicao-em-palmital.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T20:16:24+00:00",
-      "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "c3f1910e55a22b25",
-      "title": "Jovem diz ter tido reação à vacina da Chikungunya: 'Há 2 meses com coceira no corpo'",
-      "summary": "O veículo G1 publicou uma atualização sobre: jovem diz ter tido reação à vacina da Chikungunya: 'Há 2 meses com coceira no corpo'. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/24/jovem-diz-ter-tido-reacao-a-vacina-da-chikungunya-ha-2-meses-com-coceira-no-corpo.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T20:04:12+00:00",
-      "category": "Saúde",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "4cbbe666c2df277c",
-      "title": "Diferença entre extremos: temperatura entre o Rio de Janeiro e cidade da Rússia é de quase 100°C - Estadão",
-      "summary": "O veículo Estadão publicou uma atualização sobre: diferença entre extremos: temperatura entre o Rio de Janeiro e cidade da Rússia é de quase 100°C. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOGJzUXJUZXByVXJ1WGZWRjVlY2ZfdnEzM21SVi1TUVJRV040cjNmN3B2RGVBdW9mTE5nOVQ5bEdmUWxxdjAtQ1puNk9QenZnTldfVklFUXNpVkh2aHJSRVB3Z2Nacl94Tjd5alNHU1BFQVlVb2ZfWjJBZXJGd0xhdmdDRlpWRmlIMlJGem8tVF9CcWdycUoxb2Jjb3FoWkF6dXVVLXMyTHpYT1VtMzZucjc2X0hVRVFLc1A0TkRmWlVWLXBydjQxSWxWYUwwd9IB0wFBVV95cUxOTWxJRXZIRUhYWml4UDBPQTM0WjhRby1aUU5NYnVUaXJpUzZ5S3R0TzY2YnNmRUNuQldiRFFiS1VOQ0xxUDFPbTU2czItS2FLSzNQMXVuX25TaTg3Q0FsWE55OHRDWWp6SjJnLXZicGlKbWNPNzEwWGlBNFZsaFFJME1WVU45eDRDeTRBNmltV2ZsbW1VcVd4Q1ZiS1dSUVRvdDdjeG9vZHNWeGQ5WkJWcTJydkh2YW1Xelplc3Z6dFlrUjN6QzcyWEdheW8tbnhZZWJr?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-24T20:03:00+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "e5a455b18001298f",
-      "title": "Trump diz que vai sancionar restrições à exportação de chips para a China",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: trump diz que vai sancionar restrições à exportação de chips para a China. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-24T20:00:00+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "5c2a3d413450693d",
-      "title": "SpaceX confirma que reduziu a velocidade de sistema de comunicação via satélite na Ucrânia",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: spaceX confirma que reduziu a velocidade de sistema de comunicação via satélite na Ucrânia. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/spacex-confirma-que-reduziu-a-velocidade-de-sistema-de-comunicacao-via-satelite-na-ucrania.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-24T19:43:00+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "f3f12ea4bb4ea4e4",
-      "title": "Mulher morre após passar por procedimento estético nos glúteos em BH; Polícia Civil investiga caso - G1",
-      "summary": "O veículo G1 publicou uma atualização sobre: mulher morre após passar por procedimento estético nos glúteos em BH; Polícia Civil investiga caso. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdFdZMjBrdzhyaW5PTVl4WlJiMnZNX3FELUxudnlRWWxVSFlyYzJNUlZkbkZVU2JXeC0tMFBYSXdSeVFWejYxSlM5dFk3ZnJaZGdGU0pXeEhWbjc0bVM3VVFlbUdueC1UcEVWSWkyZWhnMjdDNkNVaEMtVnZaQkRZZHZicUJUZy1RWXJRbEF2QTEya1BYLUpJZDJ2Y1lKS0dhUG8xNFJiYWV4cW5LcmpXRWp6bk16c1k2cXdJUFNvVjJzZ1BKX09xMkFQVE55NWpOazNSME1ackxaZ0ktbWptTUF0Njhzb1RpUlY0Sk1RbDnSAf8BQVVfeXFMTU85WjJqckFubTdUN09jSTAxODdwVnRBRlUwNlJWNlRzSVpoUXV6N1doNHZ0a2FCd2xCQjRaMkRqRUJqcGdYNlZ3OUZadVZCLVFFc3FhOE1aU29fb1lHS3VXRFBQbG85QjctbG1PZzZmdmNXM2o0czhSckgyQVJRVjFYT3pybXRCLVlPSnotTXFzanZZY2RULWdBN29xcUV6ZnN0T2xVWFFnd2lINGx0MFhqNXkzcHpwOXVRdGpUN1dxU0JTTncyRFl6VzNwaGYwNDVYQldHQzNidkdwaXUzclhlQmhZOFlwWFpLUXZMUlpKY2VWQzR0SDNONE5lcjFj?oc=5",
-      "source": "G1",
-      "published_at": "2026-12-24T19:32:30+00:00",
-      "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -688,20 +702,6 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "bed2543e8f7681f7",
-      "title": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-      "summary": "O veículo G1 publicou uma atualização sobre: 'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-24T18:12:14+00:00",
-      "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
       "curated": false,
       "archive": false
     },
@@ -762,16 +762,16 @@
       "archive": false
     },
     {
-      "id": "bf83c128f9a67abf",
-      "title": "Aristocrata conservadora assume Congresso da Espanha e quer restringir uso de línguas regionais",
+      "id": "ddef8493c7d9f4d4",
+      "title": "Aristocrata conservadora assume Congresso da Espanha e quer restringir uso de línguas regionais - Folha de S.Paulo",
       "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: aristocrata conservadora assume Congresso da Espanha e quer restringir uso de línguas regionais. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aristocrata-conservadora-assume-congresso-da-espanha-e-quer-restringir-uso-de-linguas-regionais.shtml",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSm8yVlBZV1Rqd01qbGFQdVYzbVhTdUJRdEROSDhxQUtaSG5HX09hazYydVQzNlZPMUx4c2tZZTh1ci1aeExLVWxOZWpJOTlVYjhxVG9RbWdOS194VW9RclVaeUpMdlh0Z1lJVXNiMFNpanRYQko3ZnB1YWFPbzJOYmFpOGhjTWpSNHpneU03eVFxc2tsVl9KX2puQ3Q2aWVUSGxJVjMyVEpfYXBncWp6Smg5MWh5d1ZOWnU1UDl5RjYzSkh2MjEwdkgyVW1xVE5zTEx0ek9mYjNCc1NOSGc?oc=5",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-24T16:42:00+00:00",
       "category": "Câmara e Senado",
       "candidate": null,
       "election_type": null,
-      "via_aggregator": false,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -811,6 +811,20 @@
       "source": "O GLOBO",
       "published_at": "2026-12-24T16:20:57+00:00",
       "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "eb1f7dfaa4b61c1e",
+      "title": "Milei admite queda do PIB, mas descarta recessão da Argentina - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: milei admite queda do PIB, mas descarta recessão da Argentina. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUJ4VzdvM1M0RERMcndwd2l0WWJWaGl2WjExTFE3MWhZdklNUjZtNy1GSmxnTVZTZDFoek1xbXBJUjJWSTVlTzZycUFmVWc0MFVUZm5RcVRXN24zcHBaRDdheHg2b0J6UWczaGN2XzVXQVgwcjk1cW5VQWhXWU9JNFVCTnMxUmtmSWw0TGxZdXXSAZYBQVVfeXFMTWZNVXo1b1owVm00bHJzUE5oS1VzLUNXUVNrWW1tMENZa0MyTGg2Wi1xb0x0UGVVTUc1QWZNSElpRm9mQWZjam1qWGNMSVg3MXpncEdwOVcwQ19XdUJkMEppVWlROUhYT3M3YjIzTEQ2RVZLQUFLWU16N0k4UFBEb281S1Y4cjdRM0o2d0p1Vm5aNFhIbVNB?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-24T16:00:00+00:00",
+      "category": "Economia",
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
@@ -944,20 +958,6 @@
       "archive": false
     },
     {
-      "id": "aacc1d36f25b2832",
-      "title": "Cleitinho anuncia avanço para abater dívida de MG em R$ 19 bilhões - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: cleitinho anuncia avanço para abater dívida de MG em R$ 19 bilhões - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFVTWnF1VlMtc1VtdlN0RVVYREFBeXdBZjM5QU1Gck80ai1pYlJ0ZkVORTF4ME1ROUUzX3REQzVxR1FzRUdid21BX05MRGtSN3g5V2s0RkoyN1pKelBUZ244YU9CRzdpT3BNZ1dFUkY1VllyVEpVOTlUV2FCLXNFaGNscEZvMnREWEc2aS14dVk1QTFkcFBpMWEzalBIZnF6ZFNEU2hVc0E?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-24T13:31:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "3e051b2949052871",
       "title": "Governo Lula publica decreto com novo salário mínimo de R$ 1.743 para 2027 - Metrópoles",
       "summary": "O veículo Metrópoles publicou uma atualização sobre: governo Lula publica decreto com novo salário mínimo de R$ 1.743 para 2027 - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
@@ -965,20 +965,6 @@
       "source": "Metrópoles",
       "published_at": "2026-12-24T13:04:00+00:00",
       "category": "Governo federal",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "feed3dc7fc469009",
-      "title": "Bolsa Família: governo divulga calendário de pagamentos em 2027. Veja datas - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: bolsa Família: governo divulga calendário de pagamentos em 2027. Veja datas - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkJKSTc2RkJfVmwwWkpqVXk4UGVEREFGcjVyQnJvRnY3SEJRV3lfdFFNdzBhb1pranNCbGYzU1ZPaHBpcFVRSG5hME9QcFg1NHdVOXdyYmNfaWZWQW9raTQ5M2E3bjNYSEdCckx0M2pTRmRVWGhiRXRQbnhlSlhZZHdXTXhjSmJBT01JOGhoVmZvWmxxWXM5TjNsN0F3VnVQejByVVRHQXYyNTA?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-24T13:00:00+00:00",
-      "category": "Política",
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
@@ -1098,6 +1084,48 @@
       "archive": false
     },
     {
+      "id": "fe5a2ab9229acc43",
+      "title": "Grupo que planejava matar ministros do STF defendia anarquia, diz delegado - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: grupo que planejava matar ministros do STF defendia anarquia, diz delegado - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORG5XQzAtOVhCcFRDMnJCbG9GWnNBYnpISVhFY3hUakdRYWgyOTBKejlUcUpKRVVxUi1JT1VnUXZ6WW9hNXg5djRzeEE2MTRKdmc5d05aS05LUGpjUEFaTmR3MlQ5aExCU0tyaURzdGZLblVZdGYxUmp2cU5xLVplZGkwUGtUR3FpS2lrc0JXczRTeTBkUmVSV1lWOWxuUkN3LS01ZnpsVnZBYWJibWE4?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-24T05:40:00+00:00",
+      "category": "STF e Justiça",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "e7abb951b24bd98d",
+      "title": "Homem preso com bombas em SP é um dos líderes de extremistas, diz polícia - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: homem preso com bombas em SP é um dos líderes de extremistas, diz polícia - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2d5bVFscW5BVlhpS3NQX3N1TVFreFBUMnYyVWY3MkJDVFVnMWhWS1hXdVdzRVFWZzFYcHd1TkNFSXpvR08taUtUdUgxLWZuOG9iT3F3b3htQTdzaDVVSFRTUTNQaC1fbS1uVWJoVkVRekhwMUhraGRSS2g2VlBjUnlQczhpcWFHZnFfNS1UQ2JNaWVLVmI0bXRyVFZvVGFQV29RN0hBR1UzeHowZmc?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-24T05:30:00+00:00",
+      "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "612239e662f57612",
+      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "summary": "O veículo Agência Brasil publicou uma atualização sobre: com bandeira tarifária verde, energia não terá custo extra em janeiro. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "source": "Agência Brasil",
+      "published_at": "2026-12-24T00:56:00+00:00",
+      "category": "Economia",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
       "id": "7d3d556531d3014b",
       "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
       "summary": "O veículo Agência Brasil publicou uma atualização sobre: congresso suspende resolução que orienta abortos a vítimas de estupro. Consulte a reportagem para contexto, dados e declarações.",
@@ -1150,6 +1178,20 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "7dd06557f0f391a6",
+      "title": "TSE abre ação contra chapa Lula-Alckmin por suposto abuso de poder político e econômico - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: tSE abre ação contra chapa Lula-Alckmin por suposto abuso de poder político e econômico. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREw2djJNSTNudW01WUxDTVVyREZUNnduSnZ2c3Fpc2lSLVBtSFhUSjZncXRjRFFBZGJNZ3J4MVpKOVhPelFMTEJ6OXM5bTRsOWFhaFRpbTRWeVdJZFU3TndDTmpvUnAyQjNRRXJKT0Y3T3I4S0k0NldVZVhyeXZOZUN5NlVvLXY2VmpCcGw0WkMwc1g3WjV0M05NRkViVHo4U3V0a1FFbXdpNUR60gGyAUFVX3lxTE5STFFLcDVYWTZ0aEE0MEpqcnNZUVlDRkw3SDVjb05rdkswNVljME9zV1BCTXZGMFpqbVNtVG1LcUZHam1pb1FzVzlsR3pacE9GZnFTaVhzV1pfR3BQMDZOWlB0MzBCQm14OEM1UGNCbU9idkVBXzA5bWlpcjhzdndUMW85Q3FWX0t1M0lpTmRPOXpqOTRqZVdtXzNGLWlWeDVrSENiMEZXS2UzS09wN2x2WFE?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-23T22:37:55+00:00",
+      "category": "STF e Justiça",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -1210,20 +1252,6 @@
       "archive": false
     },
     {
-      "id": "db04492fb304bbe5",
-      "title": "Dólar cai a R$ 5,64 e Bolsa sobe com anúncio de equipe econômica da Fazenda - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: dólar cai a R$ 5,64 e Bolsa sobe com anúncio de equipe econômica da Fazenda - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kcmZjN1Bvc2pPY19ETWdYSFZSZS1tOXBsak40d2pWT2NJUTZEYXJUVnI0dnVOMmticWx3YjU2M3FKRDQ5N3gzSE92VGVLUE1oRFB6NmlmdnJEZGVqaUQ1SEZfM2pYa18tbzA5djR1NUY?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-23T21:41:00+00:00",
-      "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "ff3239f9c1d22706",
       "title": "Lula escolhe Jorge Viana para o Ministério do Meio Ambiente, dizem aliados - O GLOBO",
       "summary": "O veículo O GLOBO publicou uma atualização sobre: lula escolhe Jorge Viana para o Ministério do Meio Ambiente, dizem aliados. Consulte a reportagem para contexto, dados e declarações.",
@@ -1252,20 +1280,6 @@
       "archive": false
     },
     {
-      "id": "33d81fc2889292bb",
-      "title": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
-      "summary": "O veículo Agência Brasil publicou uma atualização sobre: grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
-      "source": "Agência Brasil",
-      "published_at": "2026-12-23T20:55:00+00:00",
-      "category": "STF e Justiça",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "ca0b14e0f588e72c",
       "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
       "summary": "O veículo Agência Câmara publicou uma atualização sobre: comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência. Consulte a reportagem para contexto, dados e declarações.",
@@ -1287,20 +1301,6 @@
       "source": "Estadão",
       "published_at": "2026-12-23T20:18:48+00:00",
       "category": "Câmara e Senado",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "6340d8e6226d1998",
-      "title": "Quem é Jack Rocha, deputada que assumirá Ministério da Igualdade Racial - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: quem é Jack Rocha, deputada que assumirá Ministério da Igualdade Racial - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGR6bGphNmFYMlpqdVJQWUdNazJsQ0RIUkZDeUtucDZUTkJzZG1IUWdwVDdsRU5BOUMzUDF6Q2FZWFFSd1dEZkJrbVNwcU5EVVlxdVhWTlFVeE1fZURvel9ZZjl3UzlpTUZON25pY3N5V1lraWZFanJLdzhMTnNYalhkRUxuUjJ2ZFJiWG10bUsxZEU2SnBCUjdmTmh0bmg2Mjk5LXBVZw?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-23T20:16:00+00:00",
-      "category": "Governo federal",
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
@@ -1336,6 +1336,20 @@
       "archive": false
     },
     {
+      "id": "de1878f277fbc4e5",
+      "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "summary": "O veículo Agência Brasil publicou uma atualização sobre: remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+      "source": "Agência Brasil",
+      "published_at": "2026-12-23T19:55:00+00:00",
+      "category": "Saúde",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
       "id": "ba072d8b71a600b6",
       "title": "Lula anuncia Camilo Santana para a Casa Civil e confirma outros oito ministros - Rádio Independente",
       "summary": "O veículo Rádio Independente publicou uma atualização sobre: lula anuncia Camilo Santana para a Casa Civil e confirma outros oito ministros - Rádio Independente. Consulte a reportagem para contexto, dados e declarações.",
@@ -1364,20 +1378,6 @@
       "archive": false
     },
     {
-      "id": "88588d2e1b2b9df9",
-      "title": "Fachin diz que rede de extremistas planejava provocar guerra civil, incendiar STF e matar ministros - Estadão",
-      "summary": "O veículo Estadão publicou uma atualização sobre: fachin diz que rede de extremistas planejava provocar guerra civil, incendiar STF e matar ministros. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTBqNFJ3WG5qRUNEdTdQMGt6NWxUQUwwb2lUNWtxcV91d2xjUk5FbjdIbkk5YzFkV0ZOUmU1NjNXa09TOEtCNG00cWc4TTBoM0xKUXh5a3UwekV4Q0pDbkNoMm5XSDEyQ0xVWnJNdGFnTDBxbTI4RUhYeFlpb21BckQxWmUyNlN4VUNIeVRoMFNHaUxkb1gwamdBLVRYSV91UWw1UC1YLUlNNnAwWUZ4RDAyeVZzejhiQ25xQXJ6U0VZV3MyV1d3Zmo4YmVCbFlhdjZXbUJBdExWeWVFbDNncWtjeUlEVFVPbkFuSnBn0gHzAUFVX3lxTE9wUWc5cGhjSFhUb2MyVUtmeTJPRy1LbUZWd2FscnJkdUcwaWVWdmJqTTVmbWhILXZXMFRGSEhvRENJaWREdFpQejBrZS1JVGxFMFVlX0tJMXhYdmR6MzdSd1Npd1E4U2FFM1NGSVVZcHpXdEptWk1UY1h6dktkUXowNWh5WnEycUZjeXJrUzVjQ1dTS3BMVll4ZjJ0d29DeUNUcU9lM0hTLURxeGVfWV9DT19GOFUzeXMtOElLbUlRVEw4aUtHc3ZOWG5YTWdFUkZGaTZBZWJ6RjA0Y0d1V0cwZlRBUVJlSUVKVTd6Vk1xSDBOVQ?oc=5",
-      "source": "Estadão",
-      "published_at": "2026-12-23T19:21:00+00:00",
-      "category": "STF e Justiça",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "3c5319b6963038e7",
       "title": "CAC, ex-PM e supremacistas: o perfil do grupo alvo da polícia e Abin por planejar ataques em Brasília - O GLOBO",
       "summary": "O veículo O GLOBO publicou uma atualização sobre: cAC, ex-PM e supremacistas: o perfil do grupo alvo da polícia e Abin por planejar ataques em Brasília. Consulte a reportagem para contexto, dados e declarações.",
@@ -1402,20 +1402,6 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "d010037dfd1767d3",
-      "title": "Polícia investiga morte de mulher que contraiu bactéria após comer em bar - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: polícia investiga morte de mulher que contraiu bactéria após comer em bar - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQTJaSEh1SXBheTBXREdDSmFzTGhfY3VWS1ZNeDc5SFp4QnlPMk1ncmFKVUxfVzAwMzdMNTRfVVJXVVpoXy1qb1pSLWZvYVJ6TU5DSUJwSklybm9wMi16ZGxlZDhyT1VidGo4U3pwQXZwSXNtdmRQYnlFS01jOUU1bUR1dXJQbmF6dzd0anBhRkpETlY3cVc0SFVxbi1uQWJVUHVXdlZ1b0dKaTA?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-23T14:39:00+00:00",
-      "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -1458,6 +1444,20 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "7f7705032a4c385d",
+      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "summary": "O veículo Agência Brasil publicou uma atualização sobre: goiás registra primeira morte por Mpox; 26 casos são investigados. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+      "source": "Agência Brasil",
+      "published_at": "2026-12-22T21:00:00+00:00",
+      "category": "Saúde",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
       "curated": false,
       "archive": false
     },
@@ -1572,26 +1572,12 @@
       "via_aggregator": true,
       "curated": false,
       "archive": false
-    },
-    {
-      "id": "71ff3facb85fd98e",
-      "title": "Congresso contorna ajuste fiscal e garante recorde de emendas no Orçamento de 2027 - O GLOBO",
-      "summary": "O veículo O GLOBO publicou uma atualização sobre: congresso contorna ajuste fiscal e garante recorde de emendas no Orçamento de 2027. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRlBFaXBjRklINTJDYldXTDZla3ZxQ1hDM0d5R0lGMW5YSEJpTXpQcGpieVdhMWhWTXNZQmhwV0lRMXZpNDhVVkZwWjFrMi1Ibi1lUjJrRy1MZk9aSWpib3BENDJfUEFwclRvOVNlVEk1RUZYRWZCaWdwVFRXQ2kxQmhqcnpJN2VKcVhqQS0zQU52cHVkVGNkRU5xaWpKV1RyRDJSYnJPQm05Z3hHUWY2Z0NPNXJXQUVJalR2MkpJU1Q3aXVxcDRQTERDMXB6eDZCVmw5NHN5bnJxU2xOUVBHYm5tVEdLZHk1NGFWejlCbmFSVWPSAYICQVVfeXFMUGtEbzhOTm11eVZrRWI4RnVFUkUyRFhocWRjWGtmaGxmUm5CZHRabWpBYktaTE85RHVUWm4xWHhYaFUyT0ZUN2JJVWZsVGNnRlhpVV9fbDVZTFdvbGJuTnp2Qk9MTmxmV0ZpVzBIc1Jya01FcGtfQ3lqS2drbFVTcU1OWG1kZWdSYkVZYXBtX29yX1BqZWRoNG1wSFBmQ0dORzI1NV9uSjd3bWwzV0tXX0ZLYlBhcnhNYUF6ZFBPa1NNYWtsUWJQaUFsMFFvVEZ2Sl85aXVWTWt5c0xnSXZMRFVaTnZCTTZpMmphRTZXS3hXcG4zUWtTcy1FRXJ2V1pWcGpB?oc=5",
-      "source": "O GLOBO",
-      "published_at": "2026-12-18T07:00:32+00:00",
-      "category": "Endividamento",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
     }
   ],
   "source_health": {
     "G1": {
       "status": "ok",
-      "items": 20
+      "items": 10
     },
     "G1 · Economia": {
       "status": "ok",
@@ -1599,15 +1585,15 @@
     },
     "Folha de S.Paulo": {
       "status": "ok",
-      "items": 25
+      "items": 22
     },
     "VEJA": {
       "status": "ok",
-      "items": 6
+      "items": 4
     },
     "The New York Times": {
       "status": "ok",
-      "items": 9
+      "items": 8
     },
     "Agência Brasil": {
       "status": "ok",
@@ -1638,54 +1624,54 @@
       "items": 4
     },
     "Agência Câmara": {
-      "status": "erro",
-      "items": 0,
-      "detail": "URLError: <urlopen error timed out>"
+      "status": "ok",
+      "items": 20
     },
     "Agência Senado": {
-      "status": "erro",
-      "items": 0,
-      "detail": "URLError: <urlopen error timed out>; URLError: <urlopen error timed out>"
+      "status": "ok",
+      "items": 15
     },
     "Metrópoles · Brasil": {
-      "status": "ok",
-      "items": 39
+      "status": "erro",
+      "items": 0,
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Metrópoles · Mundo": {
       "status": "ok",
-      "items": 23
+      "items": 22
     },
     "Metrópoles · Política": {
       "status": "ok",
-      "items": 71
+      "items": 64
     },
     "O Globo": {
       "status": "ok",
-      "items": 34
+      "items": 31
     },
     "Estadão": {
       "status": "ok",
-      "items": 21
+      "items": 23
     },
     "G1 · Busca alternativa": {
       "status": "ok",
-      "items": 22
+      "items": 18
     },
     "Folha · Busca alternativa": {
       "status": "ok",
-      "items": 34
+      "items": 31
     },
     "VEJA · Busca alternativa": {
       "status": "ok",
-      "items": 52
+      "items": 53
     },
     "Eleições · Lula": {
       "status": "ok",
-      "items": 1
+      "items": 2
     },
     "Eleições · Flávio": {
-      "status": "ok",
-      "items": 1
+      "status": "erro",
+      "items": 0,
+      "detail": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   },
   "notes": [
