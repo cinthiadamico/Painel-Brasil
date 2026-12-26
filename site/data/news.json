@@ -1,10 +1,346 @@
 {
   "schema_version": 1,
   "status": "atualizado",
-  "last_checked_at": "2026-12-25T22:54:57.448160+00:00",
-  "last_success_at": "2026-12-25T22:54:57.448160+00:00",
+  "last_checked_at": "2026-12-26T02:59:55.883291+00:00",
+  "last_success_at": "2026-12-26T02:59:55.883291+00:00",
   "coverage_window_hours": 168,
   "items": [
+    {
+      "id": "3a8fdf806092e807",
+      "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+      "summary": "O veículo The New York Times publicou uma atualização sobre: russia Hammers Kyiv Minutes After Cease-Fire Ends. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "source": "The New York Times",
+      "published_at": "2026-12-26T02:52:16+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "0e165244aba7e3f5",
+      "title": "Após proibição das bets, impasse persiste e abre espaço para lucros do crime organizado - VEJA",
+      "summary": "O veículo VEJA publicou uma atualização sobre: após proibição das bets, impasse persiste e abre espaço para lucros do crime organizado. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmpwWmtocERtSlR2dmZjckJaV3NsX2VsYTFXNFpHWDB0NklWdXhiUzlhVWNpWk1nSmV0VHl2c3Nyd002RERnYmVlem55cFpXOGdfWmxCYTh6a3YycTBaUFZRZFRvZHJ0TzNRSlUydFFwbHluUjRPWlhYUFAxVTgwLU4zZmdqMUotUFdvVVdGUFRNZVNQU1hOSVFzUGZFSkJTWVZwdlJkWkhXYk1BQTg3dGwwM2FXcDdiV3QwcWVRUQ?oc=5",
+      "source": "VEJA",
+      "published_at": "2026-12-26T02:41:12+00:00",
+      "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "f19c3b650da687c7",
+      "title": "Lei Rouanet é desconhecida por mais da metade dos brasileiros, afirma Datafolha",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: lei Rouanet é desconhecida por mais da metade dos brasileiros, afirma Datafolha. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lei-rouanet-e-desconhecida-por-mais-da-metade-dos-brasileiros-afirma-datafolha.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:15:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "ce48b4fa340e8bdc",
+      "title": "Para prever a China em 2027, olhe para Li Qiang, possível sucessor de Xi",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: para prever a China em 2027, olhe para Li Qiang, possível sucessor de Xi. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/para-prever-a-china-em-2027-olhe-para-li-qiang-possivel-sucessor-de-xi.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "221c0cd125fc8872",
+      "title": "Prefeito de Nova York cita judeus de Recife em plano de combate ao antissemitismo",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: prefeito de Nova York cita judeus de Recife em plano de combate ao antissemitismo. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/prefeito-de-nova-york-cita-judeus-de-recife-em-plano-de-combate-ao-antissemitismo.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "f68661d77d79b484",
+      "title": "Mamdani começa transformação de Nova York em 1º ano como prefeito",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: mamdani começa transformação de Nova York em 1º ano como prefeito. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mamdani-comeca-transformacao-de-nova-york-em-1o-ano-como-prefeito.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "f4cbd640615b05cf",
+      "title": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: desaceleração do emprego se espalha e põe freio em pedidos de demissão. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/desaceleracao-do-emprego-se-espalha-e-poe-freio-em-pedidos-de-demissao.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "category": "Economia",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "fb011aff07eaba24",
+      "title": "Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: datafolha: Avaliação negativa do STF recua para 40% após recorde histórico. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "category": "STF e Justiça",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "e79e2795d176b586",
+      "title": "Os melhores livros de economia de 2026, segundo Martin Wolf",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: os melhores livros de economia de 2026, segundo Martin Wolf. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/os-melhores-livros-de-economia-de-2026-segundo-martin-wolf.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "3f06b8f988134e3a",
+      "title": "É o feminismo do Lula: deu os ministérios sem grana para as mulheres, diz leitor",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: é o feminismo do Lula: deu os ministérios sem grana para as mulheres, diz leitor. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/e-o-feminismo-do-lula-deu-os-ministerios-sem-grana-para-as-mulheres-diz-leitor.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T01:35:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "7acfda79c8286e9b",
+      "title": "Estados Unidos e China travam nova batalha sobre comércio de chips de computador",
+      "summary": "O veículo G1 publicou uma atualização sobre: estados Unidos e China travam nova batalha sobre comércio de chips de computador. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/estados-unidos-e-china-travam-nova-batalha-sobre-comercio-de-chips-de-computador.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-26T01:29:31+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "0fd37cd91aa0ff47",
+      "title": "Educação financeira: escola também é lugar de aprender a lidar com o dinheiro",
+      "summary": "O veículo G1 publicou uma atualização sobre: educação financeira: escola também é lugar de aprender a lidar com o dinheiro. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/educacao-financeira-escola-tambem-e-lugar-de-aprender-a-lidar-com-o-dinheiro.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-26T01:23:01+00:00",
+      "category": "Educação",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "c582af2b9f406dc3",
+      "title": "Bolsonaro tem discreta melhora, mas ainda sofre com fadiga, diz médico - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: bolsonaro tem discreta melhora, mas ainda sofre com fadiga, diz médico - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUc4VHA3TlI5WWRLS0pUV1EzVUt6VEk4TmMxSE5UNjVfNEt5YlBVY2xNbEVHcjQ1MVVnUkx3Mktib2ZvQjEtZFZMaU43cUZRenpBTzRGLTJPem5CME5yeVVsaXJaTVZYUUR3Vm9TMDkwdGxKdWZzZmUzb1JFSkM0SE52SUpZMVh2WmdzMnk0bTdwOGFmaXJmb25FSWVMT3FsdUhrSy1rRUlwWE9rcjZSa3JaN1kwbUc4aGtxd0JB?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-26T01:13:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "3d4d1e8e624356b0",
+      "title": "Levantamento mostra queda de quase 40% no abandono escolar na educação básica da rede pública",
+      "summary": "O veículo G1 publicou uma atualização sobre: levantamento mostra queda de quase 40% no abandono escolar na educação básica da rede pública. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/levantamento-mostra-queda-de-quase-40percent-no-abandono-escolar-na-educacao-basica-da-rede-publica-no-brasil.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-26T01:10:36+00:00",
+      "category": "Educação",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "ecb5448c79f23f3d",
+      "title": "Equilíbrio do Orçamento é política social",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: equilíbrio do Orçamento é política social. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/equilibrio-do-orcamento-e-politica-social.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-26T01:00:00+00:00",
+      "category": "Endividamento",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "5a0ebc9b9b54c4b0",
+      "title": "China reforça ameaça de retaliação se Trump sancionar restrições à exportação de chips - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: china reforça ameaça de retaliação se Trump sancionar restrições à exportação de chips. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM29GeUpfUVhaelJQZzB2UXVPLW9UcEllY0JqSGVBbDhpR2VyaVVibUtGazh0ejVMWjNfcmlRRUZ4RXZ3ZC01Qkc0NmsyYkg5VmxBR1JVZVBXOHA4ajZxR1hrMU9NVlRwM2loZG1aLXZibS11WUhLSzc3YV9QMGcyYU1TZl9PTlZNVVVpX0JaX1paU2U0UF9zcGhjUV81QkZfajJhaTR5TjlsZHfSAbABQVVfeXFMTlBDVC0yMkppRllIT0l0TzE5STNwbDV2T3ZHTEMyWTZFNkNCRUIxSjNReTVFTExyNEV4NDdBMW1USDhYeWhZamtjdG4wSjR2V1N3LWd0YVZCMXpOd3hobzExVENNSkt0UEdoUFhGY1dsbGxnRGs1dDFsZFMtVnFBOXhCazZPMmNXcV9WZkJXZ3JWRE5Qa25DT2FLalQ3S3VoMlJIZERMYlk1NHdrZGk2MW4?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-26T00:27:00+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "1c65c51fdca73400",
+      "title": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
+      "summary": "O veículo G1 publicou uma atualização sobre: finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-26T00:09:38+00:00",
+      "category": "Internacional",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "48dc065e4a33c7fa",
+      "title": "Lula determina envio de ajuda humanitária ao Paraguai após enchentes - Metrópoles",
+      "summary": "O veículo Metrópoles publicou uma atualização sobre: lula determina envio de ajuda humanitária ao Paraguai após enchentes - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN1RZWTBmR0tEWFFObllrLWY2X1FieXFhbHZyYk93UVJ0ZVVXS0xWUlJRSDZteE9uZVl0MExKR0JfWTNzbWxUXzBXYjZyd0pKT1MtTWdDcWhzWXc0WHFFNlp0SndBODFGT3ZJckpDbDJ5SmNGV0Nka0hOTkU3OEtZTlhjMlAya1FYM21kVGFjbENYUWV2R3VqVlBLeFFYYUpYcjJ0Vg?oc=5",
+      "source": "Metrópoles",
+      "published_at": "2026-12-25T23:40:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "df1fba548e7ff95f",
+      "title": "Justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP)",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: justiça dá 12 horas para Sabesp normalizar abastecimento de água em Botucatu (SP). Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-12-horas-para-sabesp-normalizar-abastecimento-de-agua-em-botucatu-sp.shtml",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T23:38:00+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "c653c47959ac59f4",
+      "title": "Homem morre afogado após tentar atravessar ribeirão em Senador Amaral, MG",
+      "summary": "O veículo G1 publicou uma atualização sobre: homem morre afogado após tentar atravessar ribeirão em Senador Amaral, MG. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/25/homem-morre-afogado-ao-tentar-atravessar-ribeirao-em-senador-amaral-mg.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T23:33:25+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "63edbb60206eebc5",
+      "title": "Homem é procurado pela polícia por suspeita de matar ex-companheira a facadas no MA",
+      "summary": "O veículo G1 publicou uma atualização sobre: homem é procurado pela polícia por suspeita de matar ex-companheira a facadas no MA. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/25/homem-e-procurado-pela-policia-por-suspeita-de-matar-ex-companheira-a-facadas-no-ma.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T23:11:06+00:00",
+      "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "768432c2727ba3d2",
+      "title": "Adolescente de 13 anos vai à polícia com a mãe e admite ter participado de agressões a turista morto em SP",
+      "summary": "O veículo G1 publicou uma atualização sobre: adolescente de 13 anos vai à polícia com a mãe e admite ter participado de agressões a turista morto em SP. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/25/adolescente-de-13-anos-vai-a-policia-com-a-mae-e-admite-ter-participado-de-agressoes-a-turista-morto-em-sp.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T23:03:54+00:00",
+      "category": "Segurança",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "835dcdb32ca4e37c",
+      "title": "Criminosos roubam carro de motorista de aplicativo e se envolvem em acidente durante fuga em Teresina",
+      "summary": "O veículo G1 publicou uma atualização sobre: criminosos roubam carro de motorista de aplicativo e se envolvem em acidente durante fuga em Teresina. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/criminosos-carro-acidente.ghtml",
+      "source": "G1",
+      "published_at": "2026-12-25T22:52:21+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "4cca8e0dc2ad6b3b",
+      "title": "Mais de 40 mil toneladas de lixo foram recolhidas no Rio até esta sexta-feira, informa prefeitura - O GLOBO",
+      "summary": "O veículo O GLOBO publicou uma atualização sobre: mais de 40 mil toneladas de lixo foram recolhidas no Rio até esta sexta-feira, informa prefeitura. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeHRfQThRcDA0T1VnNVZtSWE3UmREX0dBMGRIVEV2MGx4V21fc0JueXJQV2tMZE4tSFFOdkxNeFQxa2NBUjFUMlUwbDFTSnNnUVkwUmpibS1BUThwUDhIZGpHcEJ3QmNxT3g3d1plUUp0elFwU3l5UENfU3FHdzFpS1VRSnQ5TnlFNUdkb3VGTE10OVE2bFdrblFKWk1NaGVnUFh4QWIyR3hJVGJpalZqSVJFRGNReEFpUnl0eXB5YTNfS3FGR0xBbUtEOFRpQ05MWFBta1VGb2dmdzZ4TkhOTUxoQ3TSAfMBQVVfeXFMUGMzdGVHcWJ6MjRmd2M0VUxTUUVHTDlZQlQ1RnZQVVE4dXdHVmFKWURjcnhnUzdyRGlQamZZOXZBSTJYZ3VWM0VvOGVDYjhPMUVubHlqSm1oZGt5RWJoOU4yX2lvbkVBaGNqbjNnVWwtZGR2UjhFZFpneFgwek53UFlSM2YyZlhfVV9QUHFUQUJVSEdzWXJ1YkZLWVBmNlBNeUw2VnlyRTl6WDRKYVRJaXF5WTJ3N0NuaDhIMFY4ekh4YXgwRlhLVE1BcERZUDhOejJ5TE1OZm5JTFVvM09NNFF6X0FZcXFfWVdma1BSYnViQ2h3?oc=5",
+      "source": "O GLOBO",
+      "published_at": "2026-12-25T22:51:17+00:00",
+      "category": "Política",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
     {
       "id": "28f5074b8c3bac66",
       "title": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
@@ -20,20 +356,6 @@
       "archive": false
     },
     {
-      "id": "0e165244aba7e3f5",
-      "title": "Após proibição das bets, impasse persiste e abre espaço para lucros do crime organizado - VEJA",
-      "summary": "O veículo VEJA publicou uma atualização sobre: após proibição das bets, impasse persiste e abre espaço para lucros do crime organizado. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmpwWmtocERtSlR2dmZjckJaV3NsX2VsYTFXNFpHWDB0NklWdXhiUzlhVWNpWk1nSmV0VHl2c3Nyd002RERnYmVlem55cFpXOGdfWmxCYTh6a3YycTBaUFZRZFRvZHJ0TzNRSlUydFFwbHluUjRPWlhYUFAxVTgwLU4zZmdqMUotUFdvVVdGUFRNZVNQU1hOSVFzUGZFSkJTWVZwdlJkWkhXYk1BQTg3dGwwM2FXcDdiV3QwcWVRUQ?oc=5",
-      "source": "VEJA",
-      "published_at": "2026-12-25T22:32:36+00:00",
-      "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "26c6e7ceb619d36a",
       "title": "Polícia Federal apreende R$ 1,2 milhão após mulher sacar quantia em agência no interior do Ceará",
       "summary": "O veículo G1 publicou uma atualização sobre: polícia Federal apreende R$ 1,2 milhão após mulher sacar quantia em agência no interior do Ceará. Consulte a reportagem para contexto, dados e declarações.",
@@ -41,20 +363,6 @@
       "source": "G1",
       "published_at": "2026-12-25T22:28:46+00:00",
       "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "6119c442efe76b1b",
-      "title": "Professora reencontra mãe biológica no Natal mais de 30 anos após adoção em MT",
-      "summary": "O veículo G1 publicou uma atualização sobre: professora reencontra mãe biológica no Natal mais de 30 anos após adoção em MT. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/25/professora-reencontra-mae-biologica-no-natal-apos-mais-de-30-anos-de-busca-em-mt.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T22:19:11+00:00",
-      "category": "Política",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -76,37 +384,9 @@
       "archive": false
     },
     {
-      "id": "a3ee1cc7de376467",
-      "title": "A quem faremos falta? - 25/12/2026 - Flávio Augusto - Folha de S.Paulo",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: a quem faremos falta? - 25/12/2026 - Flávio Augusto. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXFiTFB1SDgzdS1BcUZ3QkpqNVhZaXBTakU1aUFuckY4V09WNUc3Sl9HWDBELWNIYTFXMzdpN3J3aFRjNUk2TlRiTkJEa1l2S3VKOWh0WmpabVBiNVA3OEZCR0V0bEl4U0JiRXhFUHdHdDdxcmZIS3dVVjZMZW9NSDRpNEVFb2Y0NGN3R1Q1Nmw?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T22:00:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "c3cab04ce5820d0f",
-      "title": "Corpo carbonizado é encontrado embaixo do elevado do Entroncamento, em Belém",
-      "summary": "O veículo G1 publicou uma atualização sobre: corpo carbonizado é encontrado embaixo do elevado do Entroncamento, em Belém. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/pa/para/noticia/2026/12/25/corpo-carbonizado-e-encontrado-embaixo-do-elevado-do-entroncamento-em-belem.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T21:39:21+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "88ed707e28b8aca2",
-      "title": "Primeira das três tréguas de fim de ano da Guerra da Ucrânia termina sem grandes ataques",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: primeira das três tréguas de fim de ano da Guerra da Ucrânia termina sem grandes ataques. Consulte a reportagem para contexto, dados e declarações.",
+      "title": "Rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal. Consulte a reportagem para contexto, dados e declarações.",
       "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-25T21:23:00+00:00",
@@ -118,34 +398,6 @@
       "archive": false
     },
     {
-      "id": "c25c13e91197b503",
-      "title": "Chuva: professora de 66 anos morre após ser arrastada pela correnteza no RS - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: chuva: professora de 66 anos morre após ser arrastada pela correnteza no RS - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVhwLUhnaVFGNlBlM1FoUUs3X3djSzQzU2tobmZkYjNtOEtGUVJkTGUwWi1qeGlDa2Z0c1ZHcEZMdUY5QWlPMDFRbV94Z0FDdElJaTdwZEljOU1zajluNy1qUkdWbVdlam5iTnF4bFhaYzQxbEFJU2E5ZTBqeFFUYmtydDhlazNRTnh4VmdJTXBMQzdIOE0zazFaVFh6d2pGWlhrYXNFQ1Rtbmlx?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-25T21:18:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "41b11f7188ebd696",
-      "title": "Mega da Virada: Justiça decide analisar MP que reduz prêmio após o sorteio - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: mega da Virada: Justiça decide analisar MP que reduz prêmio após o sorteio - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ1l6TjdmVFZBQVd6QWNWMUxOVGZLWE03RTRQd29pX1JmWFpQOFdHRmh6UGJOT0FrcjdHc3pWOHJyMGtNQkNKSlczbjJfV2ZHUHNHX0xzNWlpTEJrdEwxUXAyeWFmLVR0SmVTWjZ1YkVJMU4xb1E5azJHWldnb29DdjFvWS1YVVV6TGtBcnVkYzVkTUZOQXBvVjZUT0phVHByUjRuQmVEcVZ1Qk9DUEp5cXlZYzlPYXBMWWhnX0EtVEFSVnlYeEVR?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-25T21:17:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "01ee94be1c589501",
       "title": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
       "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: milei diz que prevê 'fim inevitável' da inflação na Argentina. Consulte a reportagem para contexto, dados e declarações.",
@@ -153,34 +405,6 @@
       "source": "Folha de S.Paulo",
       "published_at": "2026-12-25T21:15:00+00:00",
       "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "8ff828a56b12ab5c",
-      "title": "Almir Suruí retorna liderança do movimento indígena após 25 anos",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: almir Suruí retorna liderança do movimento indígena após 25 anos. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/txai-surui/2026/12/almir-surui-retorna-lideranca-do-movimento-indigena-apos-25-anos.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T21:15:00+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "a38ca522d56d735e",
-      "title": "Prefeitura assina ordem de serviço que autoriza reforma da Praça José Bonifácio em Piracicaba; entenda",
-      "summary": "O veículo G1 publicou uma atualização sobre: prefeitura assina ordem de serviço que autoriza reforma da Praça José Bonifácio em Piracicaba; entenda. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/25/prefeitura-assina-ordem-de-servico-que-autoriza-reforma-da-praca-jose-bonifacio-em-piracicaba-entenda.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T21:09:22+00:00",
-      "category": "Política",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -230,16 +454,16 @@
       "archive": false
     },
     {
-      "id": "d68d350a00e0e460",
-      "title": "Dois integrantes do Comando Vermelho morrem após troca de tiros com policiais em Canindé",
-      "summary": "O veículo G1 publicou uma atualização sobre: dois integrantes do Comando Vermelho morrem após troca de tiros com policiais em Canindé. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/25/dois-integrantes-do-comando-vermelho-morrem-apos-troca-de-tiros-com-policiais-em-caninde.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T20:57:14+00:00",
-      "category": "Política",
+      "id": "f1454fad5d8bd66c",
+      "title": "Opinião - Aguirre Talento: Investigação dos ministros do STF tornou-se inevitável - Folha de S.Paulo",
+      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: opinião - Aguirre Talento: Investigação dos ministros do STF tornou-se inevitável. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2UzZkd6Rm0wMXpoSmlhcmRjSEgwajVQaWJjZ3otRFlLci1XYjBTdkpvazBSYk43dXZ0RkhENXBYU0NiVzJfb2tLYW9uODBDaE5FdlNoclUxUzZKUGd2UmF5VWlFWGxqWUZQQVZCNkNXUkgyWTlUWU1vR1JGUTcxZGVnbS11aF9zdGVLYXg2ZUNqc1FRX2lvRF9MV3hxdUsxaUVJcVJNZXZ5UQ?oc=5",
+      "source": "Folha de S.Paulo",
+      "published_at": "2026-12-25T21:00:00+00:00",
+      "category": "STF e Justiça",
       "candidate": null,
       "election_type": null,
-      "via_aggregator": false,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -286,30 +510,16 @@
       "archive": false
     },
     {
-      "id": "9f737bb0c9b2e268",
-      "title": "Dupla é presa após atirar em policiais militares na Bahia",
-      "summary": "O veículo G1 publicou uma atualização sobre: dupla é presa após atirar em policiais militares na Bahia. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/25/homens-atiram-contra-pms-na-bahia.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T20:20:56+00:00",
-      "category": "Política",
+      "id": "d32a9abf61a0d8b7",
+      "title": "Milei prevê o 'fim inevitável' da inflação na Argentina, mas não estabelece prazo - O GLOBO",
+      "summary": "O veículo O GLOBO publicou uma atualização sobre: milei prevê o 'fim inevitável' da inflação na Argentina, mas não estabelece prazo. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUNVSDY2XzRSTWV1SU1IYnBHa2tYZVJqVjBtdnJiaDk4VWtmRGR5YkE0Y0hST3lpQ2doYkpvczh0N1FjTkY2OUlBUGR2N1JzQnVtdWFvMHFWS2ZiX0RybkJOb2RLVkFRcG9mU0pYakhwOEJHdjZZMVpKU1VTM2UzWFllbWpvYWpQMHZDM0JwVFA2dnpXLTZhcmtiTTcteFNuX0k0VE1hTXJXVnhwT1NsTC1YVmdGVFNPRDZ3NlhlNFR3cTRIZTIzSGYwejBFY3FJZHBN0gHiAUFVX3lxTE14MDZVbmNHMXJ4Ry1oakxvRlVkVEJ3WXZieVVUV185c3J4V1ExcDd3X2xKaG5BWlB2TzduU0hWVXpOdnQyR09DNVVTUWpOZnhoSUh3eHMzSjl0SVJZSnd3SUc0elQ3eXQ0QlFfRmtSUC1NbTVoaXZzSG5ReFc0WjZCbm9MTjljNW9WQWplZl9RLXhTRzMtUFJIUlBLNk1HSFRjclhGVnJXa1ZzWXRaQVlFamwzcFVOVWxQbXV1Q2VCYzJpUE5wcTFBN2Q4LVpMbC0wcDhpWVlWU3dnZXVtRFRZZEE?oc=5",
+      "source": "O GLOBO",
+      "published_at": "2026-12-25T20:12:21+00:00",
+      "category": "Economia",
       "candidate": null,
       "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "966aef940e530582",
-      "title": "Mãe dá à luz bebê no dia de Natal dentro de ambulância em Presidente Prudente",
-      "summary": "O veículo G1 publicou uma atualização sobre: mãe dá à luz bebê no dia de Natal dentro de ambulância em Presidente Prudente. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/mae-da-a-luz-bebe-no-dia-de-natal-dentro-de-ambulancia-em-presidente-prudente.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T20:08:32+00:00",
-      "category": "Política",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -320,7 +530,7 @@
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
       "source": "Agência Brasil",
       "published_at": "2026-12-25T20:05:00+00:00",
-      "category": "Política",
+      "category": "Economia",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -380,20 +590,6 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "fbf70344555ba760",
-      "title": "Finlândia aponta que artefato abatido em seu espaço aéreo 'provavelmente' era míssil de cruzeiro da Rússia - O GLOBO",
-      "summary": "O veículo O GLOBO publicou uma atualização sobre: finlândia aponta que artefato abatido em seu espaço aéreo 'provavelmente' era míssil de cruzeiro da Rússia. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSWJLWVNCQUNMMXhZV2l4b1ZpLWJzd0JBaXBtc2NPRTVZNXR3SkRLUXhmVHJCZzJkTHRiODVXQWxYZFBmMjRvSldOVFVzX0dIVWQwMUM1ZnVXRnVuRkt1MEhwS0tjck1oeC0zMjNrS2hlX0VOd24tY3lVUV9XNENVYklNTk8ySndKX2pCekdfZTdIQnBJV0ZyOVlXZmptak1saTJOaTNkZWhsaHFDcy0tTDU5Sk1SRWsxd3JfWVRadDFFNVp3Sm9kUmJQdDZSa01TM2pocFhtbk80UDJ1NVdWcHl3Y0k5YTNvbGNVRUVIT0dlQdIBgAJBVV95cUxOVFY2Q1pDS1VBWHBUQkhfVzdWT1BGaFJPUjF0cktGQ05BU1R4RE1wbEtSSzJPTExTWDlLQkwzVmhubVFoY1NfaGUzR19qU3pGaHZPMldfY21jdTkxRi1tcjhXTDRuX29TbXNrSm5KZkt5emxKQno4MWU4ZlNXc0RiSXZJNG85SXAzekVEaVoyTXltTHd2aHFWQU8teld3SDhnTlFnU2JueTFoZTlQcUF6MXBfdFNRN2FuVTNpaUxKei1ETXRCb0stQzVhTGFGdV9wWUg1d2ZiV0hWVkRsMGRBSldHWENxaUJnMW1QcVRsVmtHYzVuckltRFRtbmZEWk9R?oc=5",
-      "source": "O GLOBO",
-      "published_at": "2026-12-25T18:50:23+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -468,20 +664,6 @@
       "archive": false
     },
     {
-      "id": "c8a3bda91bffda20",
-      "title": "Nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano - G1",
-      "summary": "O veículo G1 publicou uma atualização sobre: nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lSUF6M0lQbTRfNzNtTGFRUnNSLXhtcllxTlJpLWFJeWlOeTBYZ0JUSnZTTnFGcElDVlBpYVJlTlJhU2NiVEFHT2dvMlIxYW5vdi1Mc2tWYzNjMzdMSFRkVWxuc05BcFQ3ZmdaYkN4MTEyYVlSZ2fSAYQBQVVfeXFMTnRWb0F6WHV6VkJqTUtmQUhwM2YtMTd2eXYtdENESEtnUGQyRmxHY1FpdFpaSnpGSFRNUVVSeUtkQm13Tm9pTElvNW9ld1VFMV9RQ3ZycUprN21aUFFBN3RDdWhiTzlTbXY1Z3lZOWJweGNiQkR1Q3plYm9TSGVUOVZpNFF5?oc=5",
-      "source": "G1",
-      "published_at": "2026-12-25T17:46:19+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "51ec3004d5210225",
       "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
       "summary": "O veículo Agência Brasil publicou uma atualização sobre: síndrome Respiratória Aguda Grave mantém aumento no país. Consulte a reportagem para contexto, dados e declarações.",
@@ -489,20 +671,6 @@
       "source": "Agência Brasil",
       "published_at": "2026-12-25T17:44:00+00:00",
       "category": "Saúde",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "c27911ed4a78d364",
-      "title": "China promete retaliar restrições americanas às exportações de chips",
-      "summary": "O veículo VEJA publicou uma atualização sobre: china promete retaliar restrições americanas às exportações de chips. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://veja.abril.com.br/mundo/china-promete-retaliar-restricoes-americanas-as-exportacoes-de-chips/",
-      "source": "VEJA",
-      "published_at": "2026-12-25T17:09:15+00:00",
-      "category": "Internacional",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -545,20 +713,6 @@
       "source": "G1",
       "published_at": "2026-12-25T16:40:26+00:00",
       "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "1fb2cecc6853b191",
-      "title": "Juíza proíbe governo Trump de ocultar localização de imigrantes detidos nos EUA",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: juíza proíbe governo Trump de ocultar localização de imigrantes detidos nos EUA. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/juiza-proibe-governo-trump-de-ocultar-localizacao-de-imigrantes-detidos-nos-eua.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T15:32:00+00:00",
-      "category": "Internacional",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -622,20 +776,6 @@
       "archive": false
     },
     {
-      "id": "ee79a44a70ec9ca5",
-      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-      "summary": "O veículo Agência Brasil publicou uma atualização sobre: nigéria: tumulto mata 19 após boato sobre distribuição de comida. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-      "source": "Agência Brasil",
-      "published_at": "2026-12-25T15:26:00+00:00",
-      "category": "Internacional",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "7e7c9b42b538670f",
       "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
       "summary": "O veículo Agência Brasil publicou uma atualização sobre: covid-19: nova variante já se espalhou para todas as regiões do Brasil. Consulte a reportagem para contexto, dados e declarações.",
@@ -664,16 +804,16 @@
       "archive": false
     },
     {
-      "id": "65fb01e0636f325a",
-      "title": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: datafolha: Avaliação negativa do Congresso sobe de 26% para 32%. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml",
-      "source": "Folha de S.Paulo",
+      "id": "f8ac93217297f3ac",
+      "title": "Polícia descobre dinheiro de Deolane para loja de blindados operadora de esquema de ‘Fuminho’ do PCC - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: polícia descobre dinheiro de Deolane para loja de blindados operadora de esquema de ‘Fuminho’ do PCC. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdFVmVlgyRm1oZEM0Q201TW41ODI3ZGREazNpQXk0Y25VTUZmYVZHN2NTbXg4b0E1QWZvNFYxR0gzbTRyNjQtUUhIT2FXWklNaldqMmJMcGxlRmJoemhyV09ub3FRanhEaGRrMzM0dkRQWnV2X1hxMnM2eG11R2xPR0ZlRDBCdW9lUnA3c01UQTZXVURmLUYwSkVzWXlLYTRQMzZ4T2Nmdms3RHdzSTQ0eWtRQldGT0hLUFFaVEkwWTlXQ3pxeDFDdDd5aVVVR3lNRzh1VGxEaGYyNW42dDVsV3hZWGpScURYS096UUxn0gHzAUFVX3lxTE9yVWJRNllxdEpzN2RzN29hWERjcjR6R005VlctanVDYXFvQkdHLW1pZmszcjlUam4tWURjQWswcDlGQ2NZbkpzUnphYWNOZ1dIcmx0ZWp0YUJmNGNTNlNxcFFpWUpUbGNWOW54OGloLVdwVno4RU1MZEFLLTJfdWJBallLOXlfbDk5SEIxQTdzMUxDY3RiRmJzMGduOHJqR1lac3A2SmhVMGJfdlo5dGRkc3ZndXV6bGpjX0FTUjRORlJlR25hWGtFcG5hSDhBQU1SZ1Q3MS00ajJrckZCbXJyUFZoQXJnQTViTXA2RExZZE4zZw?oc=5",
+      "source": "Estadão",
       "published_at": "2026-12-25T15:00:00+00:00",
-      "category": "Câmara e Senado",
+      "category": "Segurança",
       "candidate": null,
       "election_type": null,
-      "via_aggregator": false,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -720,20 +860,6 @@
       "archive": false
     },
     {
-      "id": "72dbbbfa063acdc2",
-      "title": "Polícia Federal prende mulher com cápsulas de cocaína nas partes íntimas e ingeridas",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: polícia Federal prende mulher com cápsulas de cocaína nas partes íntimas e ingeridas. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-federal-prende-mulher-com-capsulas-de-cocaina-nas-partes-intimas-e-ingeridas.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T09:44:00+00:00",
-      "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "14609663c79af35b",
       "title": "Voadora em shopping: polícia pede imagens e busca casal filmado brigando com criança - G1",
       "summary": "O veículo G1 publicou uma atualização sobre: voadora em shopping: polícia pede imagens e busca casal filmado brigando com criança. Consulte a reportagem para contexto, dados e declarações.",
@@ -744,20 +870,6 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "ebc6e486a1aa6488",
-      "title": "Superintendente do HU-Unifap recebe medalha do Governo Federal por pesquisas com copaíba e urucum",
-      "summary": "O veículo G1 publicou uma atualização sobre: superintendente do HU-Unifap recebe medalha do Governo Federal por pesquisas com copaíba e urucum. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/25/superintendente-do-hu-unifap-recebe-medalha-do-governo-federal-por-pesquisas-com-copaiba-e-urucum.ghtml",
-      "source": "G1",
-      "published_at": "2026-12-25T09:00:00+00:00",
-      "category": "Governo federal",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
       "curated": false,
       "archive": false
     },
@@ -776,20 +888,6 @@
       "archive": false
     },
     {
-      "id": "64ceaea6e6a9aa04",
-      "title": "Após batalha por tratamento para doença rara, jovem cearense sonha em estudar no ITA",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: após batalha por tratamento para doença rara, jovem cearense sonha em estudar no ITA. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/apos-batalha-por-tratamento-para-doenca-rara-jovem-cearense-sonha-em-estudar-no-ita.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T07:00:00+00:00",
-      "category": "Saúde",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "789ed8131ac46341",
       "title": "Lula acolhe deputados em ministérios e aposta na Câmara para blindar governo da oposição no Congresso - O GLOBO",
       "summary": "O veículo O GLOBO publicou uma atualização sobre: lula acolhe deputados em ministérios e aposta na Câmara para blindar governo da oposição no Congresso. Consulte a reportagem para contexto, dados e declarações.",
@@ -800,48 +898,6 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "5bb021110ab3d832",
-      "title": "Ministros adversários no STF articulam aproximação para reduzir tensão em 2027",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: ministros adversários no STF articulam aproximação para reduzir tensão em 2027. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ministros-adversarios-no-stf-articulam-aproximacao-para-reduzir-tensao-em-2027.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-25T02:00:00+00:00",
-      "category": "STF e Justiça",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "d395d155f7cbe6a3",
-      "title": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-24T22:45:00+00:00",
-      "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "1f94078a81980612",
-      "title": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: seus investimentos superam a inflação, mas será que preservam seu poder de compra?. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-24T21:00:00+00:00",
-      "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
       "curated": false,
       "archive": false
     },
@@ -958,20 +1014,6 @@
       "archive": false
     },
     {
-      "id": "b4bae3a83532afd3",
-      "title": "Pedir por mulheres no STF é querer apurar supostos crimes sexuais do Master",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: pedir por mulheres no STF é querer apurar supostos crimes sexuais do Master. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/djamila-ribeiro/2026/12/pedir-por-mulheres-no-stf-e-querer-apurar-supostos-crimes-sexuais-do-master.shtml",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-24T18:00:00+00:00",
-      "category": "STF e Justiça",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "85fff59b97370632",
       "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
       "summary": "O veículo Agência Brasil publicou uma atualização sobre: cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada. Consulte a reportagem para contexto, dados e declarações.",
@@ -1000,20 +1042,6 @@
       "archive": false
     },
     {
-      "id": "ce0fdb1c108df747",
-      "title": "Moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro - Folha de S.Paulo",
-      "summary": "O veículo Folha de S.Paulo publicou uma atualização sobre: moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcmk4T3FIQWxNeFlWQVVxWUJKV0Y0MDBDby1iMXNKdFlYUmx1S1RUQTI2amxiRDNwYmdXalRwU2lhbDF3ejUwVnRyZFlNbF92WHU0dVBETzA3VVZEZmlkd08yeVQyNkRoT2RBY015d3BnN3hKb2ptd2dBLVlnTlQtNTU3VlNZdFA1VHNyWm9mSEdZRU5LUi1BdnQyNF95ZEtaQ0VOTG1xTV9IenFMZHJKNE5WdHp4WUljWjctS19CcXNMemt4dEpLZmpVT1gwY1FMd1lnSmp6NjZ0dw?oc=5",
-      "source": "Folha de S.Paulo",
-      "published_at": "2026-12-24T17:01:00+00:00",
-      "category": "STF e Justiça",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "b4b48bf1d20066e3",
       "title": "De cerveja com proteína a corante de jenipapo, indústria disputa mercado bilionário de ingredientes - c-level.folha.uol.com.br",
       "summary": "O veículo c-level.folha.uol.com.br publicou uma atualização sobre: de cerveja com proteína a corante de jenipapo, indústria disputa mercado bilionário de ingredientes - c-level.folha.uol.com.br. Consulte a reportagem para contexto, dados e declarações.",
@@ -1021,20 +1049,6 @@
       "source": "c-level.folha.uol.com.br",
       "published_at": "2026-12-24T16:34:15+00:00",
       "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "9c49c660de8d57c1",
-      "title": "Polícia pede prisão de homem que fazia obra irregular ao lado de imóvel que desabou e matou três em SP - O GLOBO",
-      "summary": "O veículo O GLOBO publicou uma atualização sobre: polícia pede prisão de homem que fazia obra irregular ao lado de imóvel que desabou e matou três em SP. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSDBSZGlVdnhNY3JyUTlFWEZGdXY0UGtSU2FieURDdVN0ZnFPLXdjcEJuMjVmX183cjNZX2ZzRU9aclRSOEJKSEN0b1RyUXpxQXhqSlExaU40d2dQT2xGcnJZcjB6YXp3LTRvYXZsWkFRTGVaUGk5RmJHa0s2X3cxeUxUcjVpY0NsQ3Nxenl0Q3A1LUtMOERWaWtacDNQRGlUS01RMGlSdk1RQnF0VzNuY0ZOQmxwTVVWTUszM3hLRXFqOGRud0w3V3lGdHFkUHNPQ1FGVlB3dUN2TVp0bDI3a2kyMFNQNWlEUEtnQmF0RkFHU0RjRGhPWW9iYnI0d9IBjAJBVV95cUxQRHMwY0JFUGJMem1VV1dMVkRUaVhPSUxSYUp5eDc5RG80ZHpBUVpYajBjNHUtMkk3NkxyYVNIWTN2TlA2V3M4ZVJpd2wwQ0VVeVpWWGhEVWxhaHZIWEc3MkNWY1F0VmdTU0hidjRaLVhrUmxDellxLW9sb3dtcW9ETWdjSE80eXowNmdVREp5YWEzTzU5d0hzUXdTOHRla2lILUdOR2M4TWNpWGtydnBBVG5LVmdTYzlwb2dpT01XYkJIMDIxS3A2ZWx0bDFFY1dheFhqUEZ1UXFiSTFsNXVMSkdFR1lQTUlUcHFTME9rRk9lYXVyengwSEVKNzZiQTI2X0Q4R3NqN3NCUWV4?oc=5",
-      "source": "O GLOBO",
-      "published_at": "2026-12-24T16:20:57+00:00",
-      "category": "Segurança",
       "candidate": null,
       "election_type": null,
       "via_aggregator": true,
@@ -1224,34 +1238,6 @@
       "archive": false
     },
     {
-      "id": "e7abb951b24bd98d",
-      "title": "Homem preso com bombas em SP é um dos líderes de extremistas, diz polícia - Metrópoles",
-      "summary": "O veículo Metrópoles publicou uma atualização sobre: homem preso com bombas em SP é um dos líderes de extremistas, diz polícia - Metrópoles. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2d5bVFscW5BVlhpS3NQX3N1TVFreFBUMnYyVWY3MkJDVFVnMWhWS1hXdVdzRVFWZzFYcHd1TkNFSXpvR08taUtUdUgxLWZuOG9iT3F3b3htQTdzaDVVSFRTUTNQaC1fbS1uVWJoVkVRekhwMUhraGRSS2g2VlBjUnlQczhpcWFHZnFfNS1UQ2JNaWVLVmI0bXRyVFZvVGFQV29RN0hBR1UzeHowZmc?oc=5",
-      "source": "Metrópoles",
-      "published_at": "2026-12-24T05:30:00+00:00",
-      "category": "Segurança",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": true,
-      "curated": false,
-      "archive": false
-    },
-    {
-      "id": "612239e662f57612",
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "summary": "O veículo Agência Brasil publicou uma atualização sobre: com bandeira tarifária verde, energia não terá custo extra em janeiro. Consulte a reportagem para contexto, dados e declarações.",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-      "source": "Agência Brasil",
-      "published_at": "2026-12-24T00:56:00+00:00",
-      "category": "Economia",
-      "candidate": null,
-      "election_type": null,
-      "via_aggregator": false,
-      "curated": false,
-      "archive": false
-    },
-    {
       "id": "7d3d556531d3014b",
       "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
       "summary": "O veículo Agência Brasil publicou uma atualização sobre: congresso suspende resolução que orienta abortos a vítimas de estupro. Consulte a reportagem para contexto, dados e declarações.",
@@ -1259,6 +1245,20 @@
       "source": "Agência Brasil",
       "published_at": "2026-12-24T00:38:00+00:00",
       "category": "Câmara e Senado",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "d72cdf09df5d6874",
+      "title": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+      "summary": "O veículo Agência Brasil publicou uma atualização sobre: fachin: ameaças a membros do STF afrontam independência do Judiciário. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+      "source": "Agência Brasil",
+      "published_at": "2026-12-23T23:26:00+00:00",
+      "category": "STF e Justiça",
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
@@ -1290,6 +1290,20 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "6de6badd9bc66601",
+      "title": "Advogado de Lulinha será ministro da Justiça no governo Lula 4 - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: advogado de Lulinha será ministro da Justiça no governo Lula 4. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONXFNM2JZd2ZkNm1taGRWWG04Sjl2emFZcTllNUk4bDZBOWVDRUdhcGhzb3NuNmpCX2oyb2pKVHVzUlh1dUpNTjBoWmI5UUlxZm9xQ09mQXZvRUNfZ2otVUY3NlNVU0tFNXNYa3U0c3VzVE9uaUpRUVJndlFxb2pSenBKZ0tOSVlNWnlhbmIyaTdRRFZzWWZ5TDFxU1lnYnVfVDFRb0VPcULSAa4BQVVfeXFMUGxTSGp3UEJ0ZmI2RVltZzBuajNYRk1RbnBueFk2ZHFOaS1Uck16c3gycnhKSk5BT0x2cUFwOE5DSUdJS3RQaXl5X1ZEbVItbGFsUEhNN28zSUx3UFBNRExnbzY5Wk5wNTJwbWVIbTJrZDF5TGpYNEh5ZXMwckxiVFJ5UFRhRDh0TjJlSkhhYWxLS2YwMVB4Z2hRUlVkSm5xUGdfRzNDRnhHbnJlNl9R?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-23T22:32:49+00:00",
+      "category": "Governo federal",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -1360,6 +1374,20 @@
       "candidate": null,
       "election_type": null,
       "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "5c327d210e58bb45",
+      "title": "PSB declara apoio à reeleição de Davi Alcolumbre para presidência do Senado - Estadão",
+      "summary": "O veículo Estadão publicou uma atualização sobre: pSB declara apoio à reeleição de Davi Alcolumbre para presidência do Senado. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0hPS2ppckpweTBmdFFQclVOaC1zaVZPZl9MWjFQWWhjNFlfUEh5bkdHVzZNaDR0U2RtYlBlTmdSbTUyS0xlV09GSDhIVG00MlowVVg5TWhRcHVyQ2Jvai1pYmVqUHVWRmcyYnBNTW84OEpHaFE5REFhVV93a1NycFZPcEtIZ3hrVGJJYkhmWmdLZEozbTl6OUZrYXdaMlRzWlJwQzZMcWdpWXcyNzktZkFOYnZnVi1R0gG-AUFVX3lxTE9IbXNJem1JTXRZV2ZQWjdjVThDYVBBNjRBZTVpcDI5a19IZWlJR09KMElJdkdqcjM5T1YyOXU0ekJQRWhyQ0Z0VDVITkg0UElBRXJJZ09hVFVuX0xUby1aZzRrUWt2dkJVV1Y5U1IzSDFpREZqNC1IQm5STFl3eGROZmZqcFh2TGJxSlpZdUpyUnA3dHNJOTBWSWZkZWNvNHFTdHNVUnY2VFlFZG1Ia2NKOHd4eDQ1ZVpkcDlvQ3c?oc=5",
+      "source": "Estadão",
+      "published_at": "2026-12-23T20:18:48+00:00",
+      "category": "Câmara e Senado",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
       "curated": false,
       "archive": false
     },
@@ -1476,6 +1504,34 @@
       "archive": false
     },
     {
+      "id": "969596639e5d1ffa",
+      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
+      "summary": "O veículo Agência Brasil publicou uma atualização sobre: brasileira se torna primeira mestra surdocega da América Latina. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
+      "source": "Agência Brasil",
+      "published_at": "2026-12-22T19:54:00+00:00",
+      "category": "Educação",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": false,
+      "curated": false,
+      "archive": false
+    },
+    {
+      "id": "23af6f856814229b",
+      "title": "Abimed pede veto de Lula a regra que pode restringir fornecedores do SUS - VEJA",
+      "summary": "O veículo VEJA publicou uma atualização sobre: abimed pede veto de Lula a regra que pode restringir fornecedores do SUS. Consulte a reportagem para contexto, dados e declarações.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMVF1Q0V2NGNiWUl0cUVwNHNET3V6UFh3aWNOM2tCRmw4OTYyQU4zeEpGNDZKZ3BfTXRyZUZ3anNSY1EzaS0yV2xDM2p2anYyZGQ0SllMYW5FcFdvQjFVWjE5RnpDUlFpM0UzYlpDcGNYUW1VRm85RWRXZDByTjBxU1BJVUo3WGItckdOWUM4bW42Tkx0WEM2MkJLMjMzSm1Hd1pUUm9MWkk?oc=5",
+      "source": "VEJA",
+      "published_at": "2026-12-22T16:26:28+00:00",
+      "category": "Saúde",
+      "candidate": null,
+      "election_type": null,
+      "via_aggregator": true,
+      "curated": false,
+      "archive": false
+    },
+    {
       "id": "999731fe68a97b04",
       "title": "Função pedagógica em secretaria de Educação poderá contar como magistério",
       "summary": "O veículo Senado Federal publicou uma atualização sobre: função pedagógica em secretaria de Educação poderá contar como magistério. Consulte a reportagem para contexto, dados e declarações.",
@@ -1549,7 +1605,7 @@
   "source_health": {
     "G1": {
       "status": "ok",
-      "items": 11
+      "items": 16
     },
     "G1 · Economia": {
       "status": "ok",
@@ -1557,15 +1613,15 @@
     },
     "Folha de S.Paulo": {
       "status": "ok",
-      "items": 30
+      "items": 32
     },
     "VEJA": {
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     "The New York Times": {
       "status": "ok",
-      "items": 7
+      "items": 8
     },
     "Agência Brasil": {
       "status": "ok",
@@ -1581,7 +1637,7 @@
     },
     "Agência Brasil · Educação": {
       "status": "ok",
-      "items": 6
+      "items": 5
     },
     "Agência Brasil · Saúde": {
       "status": "ok",
@@ -1605,23 +1661,23 @@
     },
     "Metrópoles · Brasil": {
       "status": "ok",
-      "items": 16
+      "items": 14
     },
     "Metrópoles · Mundo": {
       "status": "ok",
-      "items": 22
+      "items": 21
     },
     "Metrópoles · Política": {
       "status": "ok",
-      "items": 29
+      "items": 27
     },
     "O Globo": {
       "status": "ok",
-      "items": 26
+      "items": 28
     },
     "Estadão": {
       "status": "ok",
-      "items": 20
+      "items": 21
     },
     "G1 · Busca alternativa": {
       "status": "ok",
@@ -1629,11 +1685,11 @@
     },
     "Folha · Busca alternativa": {
       "status": "ok",
-      "items": 32
+      "items": 29
     },
     "VEJA · Busca alternativa": {
       "status": "ok",
-      "items": 54
+      "items": 53
     },
     "Eleições · Lula": {
       "status": "ok",
