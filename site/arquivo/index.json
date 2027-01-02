@@ -5,8 +5,16 @@
       "month": "2027-01",
       "days": [
         {
+          "date": "2027-01-02",
+          "count": 9,
+          "claude_count": 0,
+          "claude_original": false,
+          "path": "arquivo/2027-01/2027-01-02/materias.json",
+          "claude_path": null
+        },
+        {
           "date": "2027-01-01",
-          "count": 117,
+          "count": 145,
           "claude_count": 0,
           "claude_original": false,
           "path": "arquivo/2027-01/2027-01-01/materias.json",
